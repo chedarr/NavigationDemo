@@ -36,7 +36,7 @@ fun MainScreen(modifier: Modifier = Modifier) {
 
 @Preview(showBackground = true)
 @Composable
-fun GreetingPreview() {
+fun MainScreenPreview() {
     NavigationDemoTheme {
         Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
             MainScreen(
